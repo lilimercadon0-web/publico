@@ -1,0 +1,2 @@
+# publico
+codigos en c 
